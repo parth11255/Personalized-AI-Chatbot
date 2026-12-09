@@ -15,4 +15,6 @@ How it works:
 
 <img width="851" height="317" alt="image" src="https://github.com/user-attachments/assets/f21be1c8-3d2e-4e65-8a72-620356f4bfd1" />
 
+Demo link: https://personalized-ai-chatbot.streamlit.app/
+
 
